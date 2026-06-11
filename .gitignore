@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+tmp_eval/
+hub/
+clap_ckpt/
+bart-base/
+bert-base-uncased/
+roberta-base/
+accelerate/
+coco_caption/
